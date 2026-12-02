@@ -52,3 +52,8 @@ python main.py
 This is a learning project built to practice automation, folder monitoring, and clean project organization in Python.
 
 Last updated: January 2026
+
+
+## Copyright and usage
+
+Copyright (c) 2026 Ola Jamous (GitHub: @jamous-max). All rights reserved. See [LICENSE](LICENSE).

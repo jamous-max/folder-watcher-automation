@@ -1,3 +1,30 @@
+# Python cache
 __pycache__/
 *.pyc
-input/*.csv
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Input and generated files
+input/
+processed/
+output/
+logs/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
